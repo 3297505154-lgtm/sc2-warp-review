@@ -1,0 +1,53 @@
+name: Verify and publish WarpReview
+on:
+  push:
+    branches: [main]
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out the public revision without credentials
+        run: |
+          git init -q
+          git fetch --quiet --depth=1 --no-tags "https://github.com/${GITHUB_REPOSITORY}.git" "$GITHUB_SHA"
+          git checkout --quiet --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Test the offline app and compare packaged files
+        run: |
+          node --version
+          node tools/check.mjs
+          python3 tools/package_windows.py --check
+
+  attach:
+    if: github.event_name == 'release' && !github.event.release.prerelease
+    needs: verify
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Read only the tested files from the release commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          file="WarpReview-${GITHUB_REF_NAME#v}-Windows.zip"
+          git init -q
+          git fetch --quiet --depth=1 --no-tags "https://github.com/${GITHUB_REPOSITORY}.git" "$GITHUB_SHA"
+          git show "$GITHUB_SHA:dist/$file" > "$file"
+          git show "$GITHUB_SHA:dist/SHA256SUMS.txt" > SHA256SUMS.txt
+          git show "$GITHUB_SHA:WarpReview.html" > WarpReview.html
+          sha256sum --strict --check SHA256SUMS.txt
+      - name: Attach files without overwriting existing assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release upload "$GITHUB_REF_NAME" "WarpReview-${GITHUB_REF_NAME#v}-Windows.zip" WarpReview.html SHA256SUMS.txt
