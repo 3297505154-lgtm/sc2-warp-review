@@ -1,0 +1,13 @@
+{
+  "name": "sc2-warp-review",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "An offline, Protoss-first StarCraft II replay review tool with Chinese reports",
+  "engines": {"node": ">=22.14.0"},
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node tools/check.mjs",
+    "test:public": "node tests/replays.mjs --public"
+  }
+}

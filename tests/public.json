@@ -1,0 +1,114 @@
+{
+  "95405_0": {
+    "sha": "e4e3d3f263b5d71d6a202594908dbca12cfc42124adaa8ca18e93d257ed8b290",
+    "events": 1640,
+    "meta": [
+      12400,
+      95405,
+      "Crimson Research Lab LE",
+      4,
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "original": "f2fdfc8325c830df4648c2cbeb0ffda59089c6b717c9507413bb649e6a5fde9f"
+  },
+  "95435_0": {
+    "sha": "80e1bbda4fa3f6c33c2f192321d391fedebbfe2987859627f45b494a0b172550",
+    "events": 863,
+    "meta": [
+      11175,
+      95435,
+      "Pylon LE",
+      4,
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "original": "4cd72db4ceb334c59d66af2152e2fe9291d720e12677d1efe317e0384f492515"
+  },
+  "96314_0": {
+    "sha": "831324352c95bc5ce28467a1265f9900318a54ff944b85b58fd85b52107ea313",
+    "events": 1735,
+    "meta": [
+      14591,
+      96314,
+      "Winter Madness LE",
+      4,
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "original": "452f8ffa7232a29d4ed5a4b5488d4e8e68744fef24eb7350876635a93dae853e"
+  },
+  "96516_0": {
+    "sha": "2d62415dc6aeb1b869f8a4baa989bf035ab9a64b8c74fb623c866c51d016a968",
+    "events": 781,
+    "meta": [
+      9949,
+      96516,
+      "Tourmaline LE",
+      4,
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "original": "4bc930864e08f1bc5de1e5ce7e2af70d4bf49f8b2c3fe1f00fef26e4e8c8fc23"
+  },
+  "96516_1": {
+    "sha": "6bfad1840b282d7d5557791a01071ee86f3415975dfdb542d93b8fa8418a709f",
+    "events": 1067,
+    "meta": [
+      14571,
+      96516,
+      "White Rabbit LE",
+      4,
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "original": "09f184f43db2d4e3a42bb8d5a9c31e503665b3a4ac3554dd7e6a98125eb68e6a"
+  },
+  "96999_0": {
+    "sha": "d0732c394f70afd276e31ad7891be8fea1bd91d7b7cf107be0f6e75f2168186e",
+    "events": 796,
+    "meta": [
+      12232,
+      96999,
+      "Ruby Rock LE",
+      4,
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "original": "cc9164a9d912a492627342937d5522a84d7445cdc5ba9d0320987e89d62950fe"
+  },
+  "96999_1_133E": {
+    "sha": "87065c229061d171defea30a5b35b0baddea3d5ad0c1eb2f2a2d41ed98949dba",
+    "events": 526,
+    "meta": [
+      6507,
+      96999,
+      "Old Republic LE",
+      4,
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "original": "d7e1c3fa6acac1064cdb175229ad84a49540c9c5249f74bba4905b8441151276"
+  }
+}
