@@ -4,7 +4,9 @@
 
 输了一局神族，先回看哪一段？把《星际争霸 II》的 `.SC2Replay` 文件拖进离线页面，它会列出具体时间、双方数据和值得回看的操作。中文界面，优先神族，可切换双方视角。
 
-**第一次用**　打开 [WarpReview.html](WarpReview.html) 的文件页，点右上角的下载原始文件按钮（Download raw file）。下载后用 Windows 的 Edge 或 Chrome 双击打开，点「看公开示例」。不用安装 Python、注册账号或启动服务。拿到源码压缩包也可以直接解压，打开同名文件。
+**[下载 Windows 免安装包](https://github.com/3297505154-lgtm/sc2-warp-review/raw/refs/heads/main/dist/WarpReview-1.0.0-Windows.zip)**　·　[正式版本](https://github.com/3297505154-lgtm/sc2-warp-review/releases/latest)　·　[SHA-256 校验值](dist/SHA256SUMS.txt)
+
+**第一次用**　右击下载的 ZIP，选择「全部解压」，双击里面的 WarpReview.html，用 Edge 或 Chrome 打开，点「看公开示例」。不用安装 Python、注册账号或启动服务。也可打开 [WarpReview.html](WarpReview.html) 文件页，点右上角的下载原始文件按钮（Download raw file）。
 
 ## 一次有用的回看
 

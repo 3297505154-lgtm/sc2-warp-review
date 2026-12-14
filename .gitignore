@@ -4,6 +4,7 @@
 *.log
 *.pdf
 *.zip
+!dist/WarpReview-*-Windows.zip
 .env*
 *.pem
 *.key

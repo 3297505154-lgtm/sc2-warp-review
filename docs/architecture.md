@@ -71,6 +71,17 @@ Cues include at least three worker losses within 15 seconds, four successive sam
 
 The public suite covers builds 95405 (team-game rejection), 95435, 96314, 96516 and 96999. Local checks also exercised 97425, 97563, 98310 and 98745. Those games and derived records are excluded from the repository. Schema comparisons alone do not validate a game. Untested in-range builds warn, newer or incomplete inputs fail closed.
 
+### Windows 免安装包 · Portable distribution
+
+修改源码后先构建 HTML，再使用 Python 3.12 标准库运行打包脚本。只收录指定的 HTML、教程、许可证和第三方声明。检查模式不写入文件，会核对文件顺序、内容、权限、CRC 和 SHA-256。压缩库版本可能影响压缩包字节，请以对应版本随附的校验值为准。
+
+After building the HTML, run the following commands with Python 3.12. The packager includes only the HTML, guide, license and notices. The check validates ordering, file bytes, modes, CRC and SHA-256 without modifying files. Compression library versions may affect ZIP bytes. Use the checksums from the matching release.
+
+```sh
+python tools/package_windows.py
+python tools/package_windows.py --check
+```
+
 ### 更新协议 · Updating schemas
 
 `tools/schema.py` 使用 Python AST 读取可信的暴雪协议表。更新时先对照结构类型编号和字段，修正断言，然后再生成代码。不要只改版本上限。  

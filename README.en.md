@@ -4,7 +4,9 @@
 
 WarpReview reads StarCraft II replay files offline and gives players a short list of moments to revisit. The interface and reports are in Simplified Chinese. It prioritizes Protoss openings and lets you switch perspectives.
 
-**Run it** — Open [WarpReview.html](WarpReview.html) on GitHub and use **Download raw file**. Double-click the downloaded file in a recent Edge or Chrome browser. If you downloaded a source ZIP, extract it first. Click **看公开示例** to try the built-in example or drag in a `.SC2Replay`. No server, login, game installation or package manager is required.
+**[Download the portable Windows ZIP](https://github.com/3297505154-lgtm/sc2-warp-review/raw/refs/heads/main/dist/WarpReview-1.0.0-Windows.zip)** · [Latest release](https://github.com/3297505154-lgtm/sc2-warp-review/releases/latest) · [SHA-256 checksums](dist/SHA256SUMS.txt)
+
+Extract the ZIP, then double-click WarpReview.html in a recent Edge or Chrome browser. Alternatively open [WarpReview.html](WarpReview.html) on GitHub and use **Download raw file**. Click **看公开示例** to try the built-in example or drag in a `.SC2Replay`. No server, login, game installation or package manager is required.
 
 ## A review you can check
 
